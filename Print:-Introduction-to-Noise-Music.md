@@ -1,4 +1,4 @@
-#Meta
+# Meta
 
 #### Project Objective
 Introduce music listeners to noise music while also developing my lettering and typography skills.
