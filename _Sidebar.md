@@ -1,5 +1,0 @@
-UX
-
-Print
-
-Web
