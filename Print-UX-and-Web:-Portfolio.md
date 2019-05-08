@@ -16,4 +16,4 @@ GitHub Pages, Wiki
 Solo project. Some assistance from peers for critique and testing. 
 
 #### Insights
-N/A
+Portfolios are hard to make. 
